@@ -1,0 +1,156 @@
+{
+  "zero_hardcoding": {
+    "scanned_py_files": 25,
+    "prohibited_question_id_hits": 0,
+    "other_uuid_literals": 0
+  },
+  "submission_compliance": {
+    "questions_verified": 600,
+    "total_evidence_bullets": 1579,
+    "max_calls_per_question": 10,
+    "max_generated_tokens_per_question": 5295,
+    "bytes": 510509
+  },
+  "min_generative_calls_per_q": 2,
+  "declared_model_params": 3075098624,
+  "train_r8_blind_cv": {
+    "mean_score": 0.9861,
+    "per_question": [
+      {
+        "idx": 1,
+        "a": 1.0,
+        "c": 1.0,
+        "score": 1.0
+      },
+      {
+        "idx": 2,
+        "a": 1.0,
+        "c": 0.5,
+        "score": 0.875
+      },
+      {
+        "idx": 3,
+        "a": 1.0,
+        "c": 1.0,
+        "score": 1.0
+      },
+      {
+        "idx": 4,
+        "a": 1.0,
+        "c": 1.0,
+        "score": 1.0
+      },
+      {
+        "idx": 5,
+        "a": 1.0,
+        "c": 1.0,
+        "score": 1.0
+      },
+      {
+        "idx": 6,
+        "a": 1.0,
+        "c": 1.0,
+        "score": 1.0
+      },
+      {
+        "idx": 7,
+        "a": 1.0,
+        "c": 1.0,
+        "score": 1.0
+      },
+      {
+        "idx": 8,
+        "a": 1.0,
+        "c": 1.0,
+        "score": 1.0
+      },
+      {
+        "idx": 9,
+        "a": 1.0,
+        "c": 1.0,
+        "score": 1.0
+      }
+    ]
+  },
+  "case_weighted_r1_parity": 0.5991,
+  "domain_weighted_r1_parity": {
+    "transport": 0.6021,
+    "urban_greenery": 0.6146,
+    "buildings_energy": 0.5805
+  },
+  "unweighted_any_num_hit": "464/557 (83.30%)",
+  "yes_no_polarity_agreement": "141/152 (92.76%)",
+  "think_tag_leaks": 0,
+  "garbled_or_short_answers": 0,
+  "unexpected_abstentions": 5,
+  "r9_proxy_600_audit": {
+    "strict_case_weighted_r1_parity": 0.609,
+    "rubric_case_weighted_r1_parity": 0.7046,
+    "domain_strict_r1_parity": {
+      "transport": 0.5884,
+      "urban_greenery": 0.6244,
+      "buildings_energy": 0.6141
+    },
+    "domain_rubric_r1_parity": {
+      "transport": 0.6853,
+      "urban_greenery": 0.7154,
+      "buildings_energy": 0.7129
+    },
+    "lead_polarity_600q_rate": 0.8068,
+    "lead_polarity_600q_counts": "142/176",
+    "answer_prefix_leaks_600q": 0,
+    "split_breakdown": {
+      "gate100": {
+        "n": 100,
+        "mean_strict": 0.7132,
+        "mean_rubric": 0.7784,
+        "lead_polarity_rate": 0.8919,
+        "lead_polarity_counts": "33/37",
+        "answer_prefix_leaks": 0
+      },
+      "holdout50": {
+        "n": 50,
+        "mean_strict": 0.6525,
+        "mean_rubric": 0.7392,
+        "lead_polarity_rate": 0.875,
+        "lead_polarity_counts": "14/16",
+        "answer_prefix_leaks": 0
+      },
+      "holdout50_v2": {
+        "n": 50,
+        "mean_strict": 0.6431,
+        "mean_rubric": 0.7287,
+        "lead_polarity_rate": 0.9,
+        "lead_polarity_counts": "9/10",
+        "answer_prefix_leaks": 0
+      },
+      "virgin25": {
+        "n": 25,
+        "mean_strict": 0.4978,
+        "mean_rubric": 0.6235,
+        "lead_polarity_rate": 1.0,
+        "lead_polarity_counts": "3/3",
+        "answer_prefix_leaks": 0
+      },
+      "virgin25_v2": {
+        "n": 25,
+        "mean_strict": 0.5512,
+        "mean_rubric": 0.6276,
+        "lead_polarity_rate": 0.5,
+        "lead_polarity_counts": "3/6",
+        "answer_prefix_leaks": 0
+      },
+      "other350": {
+        "n": 350,
+        "mean_strict": 0.5721,
+        "mean_rubric": 0.6784,
+        "lead_polarity_rate": 0.7692,
+        "lead_polarity_counts": "80/104",
+        "answer_prefix_leaks": 0
+      }
+    }
+  },
+  "min_calls_per_q": 2,
+  "max_calls_per_q": 10,
+  "max_tokens_per_q": 5295
+}

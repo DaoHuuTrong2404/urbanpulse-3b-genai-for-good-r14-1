@@ -1,0 +1,28 @@
+{
+  "submitted_at_utc": "2026-12-12T07:03:37.853078+00:00",
+  "submission_file": "Submission_GenAI_R14_1_ttc_staged.md",
+  "submission_bytes": 510509,
+  "submission_sha256": "722b4fc74de426fd61946e66e9826fe45afd0d5e795f12b2d54c14d88e9786b3",
+  "version": "v4.4.1-r14.1 --ttc-mode",
+  "total_subs_used": 12,
+  "subs_remaining": 8,
+  "zindi_submission": {
+    "id": "94iFzufZ",
+    "competition_id": "GenAI-for-Good-Challenge",
+    "created_at": "2026-12-12T06:59:46.975Z",
+    "public_score": 0.671030092,
+    "comment": "UrbanPulse-3B v4.4.1-r14.1 --ttc-mode (SmolLM3-3B Apache-2.0 compliant, strict_cw 0.6090, rubric_cw 0.7046, pol 80.7%, Fleet500 0.6121, Virgin50 0.5247)",
+    "filename": "Submission_GenAI_R14_1_ttc_staged.md",
+    "status": "successful",
+    "status_description": null,
+    "chosen": false,
+    "submitter": "daohuutrong2404",
+    "rubric_type": null,
+    "supports_rubric": false,
+    "banned": false,
+    "selectable": true,
+    "url": "[REDACTED_PRESIGNED_URL]"
+  },
+  "leaderboard_entry": null,
+  "leaderboard_cutoffs": {}
+}

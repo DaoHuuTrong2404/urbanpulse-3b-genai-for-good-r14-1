@@ -1,0 +1,15 @@
+{
+  "total_sources": 188,
+  "total_chunks": 2231,
+  "map_ocr_counts": {
+    "SRC_78ae4e9d8616": 436,
+    "SRC_cd7894632d0a": 400
+  },
+  "xml_meta_keys": [
+    "SRC_154de5e9512c",
+    "SRC_48dbc4d94819",
+    "SRC_50064e431b16",
+    "SRC_ba4d4f7707e8"
+  ],
+  "elapsed_sec": 723.07
+}
